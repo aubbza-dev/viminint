@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publish Your Church Website - Easy Guide</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #1a4c8e;
+            --secondary: #e8b738;
+            --accent: #d35400;
+            --light: #f8f9fa;
+            --dark: #343a40;
+            --text: #333333;
+            --gray: #6c757d;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text);
+            line-height: 1.6;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 5px solid var(--secondary);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: var(--primary);
+            margin: 30px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--secondary);
+        }
+        
+        h3 {
+            color: var(--dark);
+            margin: 20px 0 10px;
+        }
+        
+        .intro {
+            text-align: center;
+            margin: 30px 0;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .step {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            border-left: 5px solid var(--secondary);
+        }
+        
+        .step-number {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            line-height: 40px;
+            border-radius: 50%;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        
+        .platforms {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .platform {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .platform-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: background 0.3s;
+        }
+        
+        .btn:hover {
+            background: var(--accent);
+        }
+        
+        .website-preview {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin: 30px 0;
+        }
+        
+        .code-block {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 20px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 20px 0;
+            font-family: 'Courier New', monospace;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 40px;
+            background: var(--dark);
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .steps, .platforms {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Publish Your Church Website</h1>
+            <p>Easy Step-by-Step Guide to Get Your Website Online for Free</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <h2>Complete Guide to Free Website Hosting</h2>
+            <p>Follow these simple steps to publish your church website on free hosting platforms. No technical expertise required!</p>
+        </div>
+
+        <div class="steps">
+            <div class="step">
+                <h3><span class="step-number">1</span> Prepare Your Website Files</h3>
+                <p>Create a folder on your computer and save your HTML, CSS, and JavaScript files in it. Include any images in a subfolder named "images".</p>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">2</span> Choose a Free Hosting Platform</h3>
+                <p>Select one of the free hosting platforms listed below. Each has its own advantages - choose based on your needs.</p>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">3</span> Create an Account</h3>
+                <p>Sign up for a free account on your chosen platform. Most only require an email address.</p>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">4</span> Upload Your Files</h3>
+                <p>Use the platform's upload feature to add your website files. This is usually done through a web interface.</p>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">5</span> Verify Your Website</h3>
+                <p>Visit the URL provided by the hosting platform to make sure your website is working correctly.</p>
+            </div>
+            
+            <div class="step">
+                <h3><span class="step-number">6</span> Share Your Website</h3>
+                <p>Share the link to your website on social media, in emails, and with your congregation!</p>
+            </div>
+        </div>
+
+        <h2>Free Hosting Platforms</h2>
+        <div class="platforms">
+            <div class="platform">
+                <div class="platform-icon">
+                    <i class="fab fa-github"></i>
+                </div>
+                <h3>GitHub Pages</h3>
+                <p>Free hosting for static websites directly from your GitHub repository.</p>
+                <p><strong>URL Format:</strong> username.github.io/repositoryname</p>
+                <a href="https://pages.github.com/" target="_blank" class="btn">Get Started</a>
+            </div>
+            
+            <div class="platform">
+                <div class="platform-icon">
+                    <i class="fab fa-netlify"></i>
+                </div>
+                <h3>Netlify</h3>
+                <p>Drag-and-drop interface with continuous deployment from Git repositories.</p>
+                <p><strong>URL Format:</strong> sitename.netlify.app</p>
+                <a href="https://www.netlify.com/" target="_blank" class="btn">Get Started</a>
+            </div>
+            
+            <div class="platform">
+                <div class="platform-icon">
+                    <i class="fab fa-google"></i>
+                </div>
+                <h3>Firebase Hosting</h3>
+                <p>Google's hosting platform with global CDN and free SSL certificate.</p>
+                <p><strong>URL Format:</strong> sitename.web.app</p>
+                <a href="https://firebase.google.com/products/hosting" target="_blank" class="btn">Get Started</a>
+            </div>
+            
+            <div class="platform">
+                <div class="platform-icon">
+                    <i class="fas fa-cloud"></i>
+                </div>
+                <h3>Vercel</h3>
+                <p>Optimized for static sites with automatic deployments from Git repositories.</p>
+                <p><strong>URL Format:</strong> sitename.vercel.app</p>
+                <a href="https://vercel.com/" target="_blank" class="btn">Get Started</a>
+            </div>
+        </div>
+
+        <div class="website-preview">
+            <h2>Ready-to-Use Church Website Template</h2>
+            <p>Below is a complete, ready-to-publish church website template. Copy the entire code and save it as "index.html" to use immediately.</p>
+            
+            <div class="code-block">
+&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Victory Ministries International&lt;/title&gt;
+    &lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"&gt;
+    &lt;style&gt;
+        :root {
+            --primary: #1a4c8e;
+            --secondary: #e8b738;
+            --accent: #d35400;
+            --light: #f8f9fa;
+            --dark: #343a40;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            color: #333;
+            line-height: 1.6;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-text {
+            margin-left: 10px;
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-menu li {
+            margin-left: 25px;
+        }
+        
+        .nav-menu a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-menu a:hover {
+            color: var(--secondary);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: white;
+            margin-top: 80px;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--secondary);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        
+        .btn:hover {
+            background-color: var(--accent);
+            transform: translateY(-3px);
+        }
+        
+        /* Section Styles */
+        .section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-title h2 {
+            font-size: 2.5rem;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+        
+        /* About Section */
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Services Section */
+        .services {
+            background-color: #f8f9fa;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-content {
+            padding: 20px;
+        }
+        
+        .service-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+        
+        .footer-col h4 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+        }
+        
+        .footer-col p, .footer-col a {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 10px;
+            display: block;
+            text-decoration: none;
+        }
+        
+        .footer-col a:hover {
+            color: var(--secondary);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: var(--secondary);
+        }
+        
+        .copyright {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 768px) {
+            .about-content {
+                flex-direction: column;
+            }
+            
+            .nav-menu {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;header&gt;
+        &lt;div class="container header-container"&gt;
+            &lt;div class="logo"&gt;
+                &lt;div class="logo-text"&gt;VIMI&lt;/div&gt;
+            &lt;/div&gt;
+            
+            &lt;ul class="nav-menu"&gt;
+                &lt;li&gt;&lt;a href="#home"&gt;Home&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#about"&gt;About&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#services"&gt;Services&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#sermons"&gt;Sermons&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#connect"&gt;Connect&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+            
+            &lt;div class="mobile-menu-btn"&gt;
+                &lt;i class="fas fa-bars"&gt;&lt;/i&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/header&gt;
+
+    &lt;section class="hero" id="home"&gt;
+        &lt;div class="hero-content"&gt;
+            &lt;h1&gt;Victory Ministries International&lt;/h1&gt;
+            &lt;p&gt;Raising a Victorious Generation for Christ&lt;/p&gt;
+            &lt;div&gt;
+                &lt;a href="#" class="btn"&gt;Join Us This Sunday&lt;/a&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section class="section" id="about"&gt;
+        &lt;div class="container"&gt;
+            &lt;div class="section-title"&gt;
+                &lt;h2&gt;About Us&lt;/h2&gt;
+            &lt;/div&gt;
+            
+            &lt;div class="about-content"&gt;
+                &lt;div class="about-text"&gt;
+                    &lt;h3&gt;Our Mission & Vision&lt;/h3&gt;
+                    &lt;p&gt;Victory Ministries International is dedicated to raising a victorious generation for Christ through prophetic teaching, worship, and community outreach that transforms lives and impacts our world.&lt;/p&gt;
+                    &lt;p&gt;We envision individuals and families living in victory, walking in purpose, and advancing God's kingdom in every sphere of society.&lt;/p&gt;
+                    &lt;a href="#" class="btn" style="margin-top: 20px;"&gt;Learn More&lt;/a&gt;
+                &lt;/div&gt;
+                
+                &lt;div class="about-image"&gt;
+                    &lt;img src="https://images.unsplash.com/photo-1582211594535-4cee3d1ae267?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Church Service"&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section class="section services" id="services"&gt;
+        &lt;div class="container"&gt;
+            &lt;div class="section-title"&gt;
+                &lt;h2&gt;Our Services&lt;/h2&gt;
+            &lt;/div&gt;
+            
+            &lt;div class="services-grid"&gt;
+                &lt;div class="service-card"&gt;
+                    &lt;div class="service-content"&gt;
+                        &lt;h3&gt;Sunday Service&lt;/h3&gt;
+                        &lt;p&gt;Join us for our powerful Sunday worship experience with inspiring messages and uplifting music.&lt;/p&gt;
+                        &lt;p&gt;&lt;strong&gt;Time:&lt;/strong&gt; 9:00 AM - 12:00 PM&lt;/p&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                
+                &lt;div class="service-card"&gt;
+                    &lt;div class="service-content"&gt;
+                        &lt;h3&gt;Thursday Warfare Service&lt;/h3&gt;
+                        &lt;p&gt;A service dedicated to spiritual warfare and breakthrough prayers for overcoming life's challenges.&lt;/p&gt;
+                        &lt;p&gt;&lt;strong&gt;Time:&lt;/strong&gt; 6:00 PM - 8:00 PM&lt;/p&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                
+                &lt;div class="service-card"&gt;
+                    &lt;div class="service-content"&gt;
+                        &lt;h3&gt;Monday Miracle Service&lt;/h3&gt;
+                        &lt;p&gt;Experience God's miraculous power and healing in this specially anointed service.&lt;/p&gt;
+                        &lt;p&gt;&lt;strong&gt;Time:&lt;/strong&gt; 6:00 PM - 8:00 PM&lt;/p&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;footer&gt;
+        &lt;div class="container"&gt;
+            &lt;div class="footer-container"&gt;
+                &lt;div class="footer-col"&gt;
+                    &lt;h4&gt;Victory Ministries International&lt;/h4&gt;
+                    &lt;p&gt;Raising a Victorious Generation for Christ&lt;/p&gt;
+                    &lt;div class="social-links"&gt;
+                        &lt;a href="https://www.facebook.com/viminint" target="_blank"&gt;&lt;i class="fab fa-facebook-f"&gt;&lt;/i&gt;&lt;/a&gt;
+                        &lt;a href="#"&gt;&lt;i class="fab fa-youtube"&gt;&lt;/i&gt;&lt;/a&gt;
+                        &lt;a href="#"&gt;&lt;i class="fab fa-whatsapp"&gt;&lt;/i&gt;&lt;/a&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;
+                
+                &lt;div class="footer-col"&gt;
+                    &lt;h4&gt;Contact Info&lt;/h4&gt;
+                    &lt;p&gt;&lt;i class="fas fa-map-marker-alt"&gt;&lt;/i&gt; 123 Church Street, Lagos, Nigeria&lt;/p&gt;
+                    &lt;p&gt;&lt;i class="fas fa-phone"&gt;&lt;/i&gt; +234 123 456 7890&lt;/p&gt;
+                    &lt;p&gt;&lt;i class="fas fa-envelope"&gt;&lt;/i&gt; info@viminint.org&lt;/p&gt;
+                &lt;/div&gt;
+                
+                &lt;div class="footer-col"&gt;
+                    &lt;h4&gt;Service Times&lt;/h4&gt;
+                    &lt;p&gt;Sunday: 9:00 AM - 12:00 PM&lt;/p&gt;
+                    &lt;p&gt;Thursday: 6:00 PM - 8:00 PM&lt;/p&gt;
+                    &lt;p&gt;Monday: 6:00 PM - 8:00 PM&lt;/p&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+            
+            &lt;div class="copyright"&gt;
+                &lt;p&gt;&copy; 2023 Victory Ministries International. All rights reserved.&lt;/p&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/footer&gt;
+
+    &lt;script&gt;
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</div>
+            
+            <p>Copy the entire code above, paste it into a text editor (like Notepad or VS Code), and save it as <strong>index.html</strong>. Then follow the steps above to publish it!</p>
+            <a href="#" class="btn">Download This Template</a>
+        </div>
+
+        <div class="card">
+            <h2>Additional Tips</h2>
+            <ul>
+                <li>Test your website on different devices before publishing</li>
+                <li>Ask friends or congregation members to review the site</li>
+                <li>Update your content regularly to keep it fresh</li>
+                <li>Consider using a custom domain name for a more professional look</li>
+                <li>Add Google Analytics to track your website visitors</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2023 Church Website Publishing Guide | For Victory Ministries International</p>
+            <p>Need help? Contact us: support@viminint.org</p>
+        </div>
+    </footer>
+</body>
+</html>
